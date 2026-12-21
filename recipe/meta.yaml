@@ -4,7 +4,7 @@
 
 package:
   name: r-patrick
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 85d2b87dbd4ff12ebdd3bcb1d06b5b7b2c9ee66648590f8505bf96673263c815
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
   rpaths:
